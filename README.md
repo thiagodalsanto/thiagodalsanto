@@ -56,8 +56,8 @@
 
 ## 📚 Education & Certifications  
 
-🎓 Master in **Software Engineering** (2026)  
-🎓 Bachelor in **Computer Science** (2019)  
+🎓 Master's in **Software Engineering** (2026)  
+🎓 Bachelor's in **Computer Science** (2024)  
 
 ---
 
