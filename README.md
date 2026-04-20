@@ -1,6 +1,6 @@
 # 👋 Hi, I’m Thiago Dal Santo
 
-🚀 **Mobile & Web Engineer** | React, Next.js, Angular & Flutter, passionate about building **scalable cloud-native applications** and **beautiful user interfaces**.  
+🚀 **Web & Mobile Engineer** | React, Next.js, Angular & Flutter, passionate about building **scalable cloud-native applications** and **beautiful user interfaces**.  
 
 📍 Based in Portugal | ☁️ AWS & GCP enthusiast | 🌐 Web-centric mindset 
 
