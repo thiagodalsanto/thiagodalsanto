@@ -1,13 +1,13 @@
 # 👋 Hi, I’m Thiago Dal Santo
 
-🚀 **Mobile & Web Engineer** | Flutter, React Native, Angular & React, passionate about building **scalable cloud-native applications** and **beautiful user interfaces**.  
+🚀 **Mobile & Web Engineer** | React, Next.js, Angular & Flutter, passionate about building **scalable cloud-native applications** and **beautiful user interfaces**.  
 
-📍 Based in Portugal | ☁️ AWS & GCP enthusiast | 📱 Mobile-first mindset  
+📍 Based in Portugal | ☁️ AWS & GCP enthusiast | 🌐 Web-centric mindset 
 
 ---
 
 ## 💡 About Me
-- 🚀 Building **mobile & web apps** with Flutter, React Native, Angular & React  
+- 🚀 Building **web & mobile apps** with React, Next.js, Angular & Flutter
 - ☁️ Experienced in **cloud-native architectures** on AWS & GCP  
 - 💡 Focused on **clean, maintainable code** and scalable solutions  
 - 🌐 Passionate about creating **beautiful UIs** and **end-to-end experiences**
@@ -17,16 +17,19 @@
 ## 🔧 Tech Stack
 
 ### **Languages & Frameworks**
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white) 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white) 
-![React Native](https://img.shields.io/badge/React%20Native-0095D5?style=for-the-badge&logo=react&logoColor=white) 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) 
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white) 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) 
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white) 
-![Material UI](https://img.shields.io/badge/Material_UI-0081CB?style=for-the-badge&logo=mui&logoColor=white) 
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white) 
+![React Native](https://img.shields.io/badge/React%20Native-0095D5?style=for-the-badge&logo=react&logoColor=white) 
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white) 
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white) 
 ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Material UI](https://img.shields.io/badge/Material_UI-0081CB?style=for-the-badge&logo=mui&logoColor=white) 
+![Chakra UI](https://img.shields.io/badge/Chakra_UI-319795?style=for-the-badge&logo=chakraui&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white) 
+![SASS](https://img.shields.io/badge/SASS-CC6699?style=for-the-badge&logo=sass&logoColor=white)
 
 
 ### **Databases**
