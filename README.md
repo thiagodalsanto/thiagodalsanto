@@ -35,6 +35,8 @@ Experienced in designing and delivering **cloud-native solutions** with strong a
 ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![Material UI](https://img.shields.io/badge/Material_UI-0081CB?style=for-the-badge&logo=mui&logoColor=white) 
 ![Chakra UI](https://img.shields.io/badge/Chakra_UI-319795?style=for-the-badge&logo=chakraui&logoColor=white)
+![ShadCN/UI](https://img.shields.io/badge/shadcn%2Fui-000000?style=for-the-badge&logo=radixui&logoColor=white)
+![Radix UI](https://img.shields.io/badge/Radix_UI-161618?style=for-the-badge&logo=radixui&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white) 
 ![SASS](https://img.shields.io/badge/SASS-CC6699?style=for-the-badge&logo=sass&logoColor=white)
 
@@ -57,13 +59,13 @@ Experienced in designing and delivering **cloud-native solutions** with strong a
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Windows Server](https://img.shields.io/badge/Windows_Server-0078D6?style=for-the-badge&logo=windows&logoColor=white)  
 
-**Practices**
+**Testing**
 
-![Clean Code](https://img.shields.io/badge/Clean_Code-2C3E50?style=for-the-badge&logo=code&logoColor=white) 
-![SOLID](https://img.shields.io/badge/SOLID_Principles-2C4F7C?style=for-the-badge&logo=solid&logoColor=white) 
-![Agile](https://img.shields.io/badge/Agile-FF6600?style=for-the-badge&logo=agile&logoColor=white) 
-![Scrum](https://img.shields.io/badge/Scrum-009FDA?style=for-the-badge&logo=scrum&logoColor=white) 
-![CI/CD](https://img.shields.io/badge/CI/CD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
+![Mocha](https://img.shields.io/badge/Mocha-8D6748?style=for-the-badge&logo=mocha&logoColor=white)
+![Chai](https://img.shields.io/badge/Chai-A30701?style=for-the-badge&logo=chai&logoColor=white)
+![Jasmine](https://img.shields.io/badge/Jasmine-8A4182?style=for-the-badge&logo=jasmine&logoColor=white)
+![Flutter Testing](https://img.shields.io/badge/Flutter_Testing-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 
 ## Education
 
@@ -77,6 +79,7 @@ Experienced in designing and delivering **cloud-native solutions** with strong a
 
 ## 📫 Connect with Me  
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-thiagodalsanto-blue?logo=linkedin&style=for-the-badge)](https://linkedin.com/in/thiagodalsanto)   
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-thiagodalsanto-0A66C2?logo=linkedin&logoColor=white&style=for-the-badge)](https://linkedin.com/in/thiagodalsanto)   
 [![GitHub](https://img.shields.io/badge/GitHub-thiagodalsanto-black?logo=github&style=for-the-badge)](https://github.com/thiagodalsanto)   
+[![Website](https://img.shields.io/badge/Website-thiagodalsanto.pt-7008A3?style=for-the-badge&logo=google-chrome&logoColor=white)](https://thiagodalsanto.pt)  
 [![Email](https://img.shields.io/badge/Email-thiagodalsantodaluz%40gmail.com-red?logo=gmail&style=for-the-badge)](mailto:thiagodalsantodaluz@gmail.com)    
